@@ -1,0 +1,29 @@
+<html>
+<head>
+    <title>Instagram login Page</title>
+ </head>
+<body>
+        <img src="image.png"  style="position: absolute;top:100px;left:200px;width: 450px;height: auto;"><br>
+
+        <div  style="position:absolute;right:250px;top:100px;">
+        <h1>Instagram</h1>
+        <input style="width:200px; height:30px;; margin-top: 20px;"  type="text" placeholder="Phonenumber or Username"> <br>
+        <input style="width:200px; height:30px;; margin-top: 5px;" type="password" placeholder="Password"> <br>
+        <br>
+        <button style="position: absolute;right:80px;width: max-content;">Log in</button>
+        <br><br>
+        <pre>----------  OR  ----------</pre>
+        <a href="" style="position: absolute;left: 30px;">Log in with facebook</a>
+        <br><br>
+        <a style="position: absolute;left: 10px;">Forgotten your password?</a>
+        <br><br><br>
+        <p>Don't have an account? <a href="#">Sign up</a></p>
+    </div>
+    <div style="position: absolute;bottom: 60px;left: 100px;">
+        <h5><pre>Meta  About  Blog  Jobs  Help  API  Privacy  Terms  Locations  Instagram Lite  Meta Al  Meta Al articles   Threads  Contact uploading and non-users   Meta Verified
+
+
+                                                         English (UK) ^ © 2025 Instagram from Meta Meta Verified</pre></h5>
+    </div>
+</body>
+</html>
